@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    margin: 0 auto;
+}
+.container{
+    width: 80%;
+    height: 80%;
+    margin: 0 auto;
+}
+.header{
+    width: 100%;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.menu{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu ul{
+    display: flex;
+    gap: 20px;
+    margin-right: 10px;
+}
+.button{
+    padding: 10px 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+}
+a{
+    color: black;
+}
+.rasm{
+    text-align: center;
+}
+.ikon{
+    margin-left: 150px;
+}
+.shop{
+    margin-left: 20px;
+}
+.text{
+    text-align: center;
+    margin-top: 150px;
+}
+.text p{
+    margin-top: 40px;
+    width: 330px;
+    margin-left: 380px;
+    
+}
+.qism2{
+    background-color: rgba(243, 251, 248, 1);
+    height: 600px;
+    width: 100%;
+}
+.konsta img{
+    background-color: rgba(9, 166, 109, 1);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+}
+.konsta{
+    text-align: center;
+    margin-top: 40px;
+    width: 40px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+.baby{
+    display: flex;
+    justify-content: space-around;
+    
+}
+.text1{
+    margin-top: 20px;
+    margin-left: 750px;
+}
+.ovshiy{
+    width: 853px;
+    height: 448px;
+    display: flex;
+    justify-content: space-around;
+
+}
+.cards{
+    width: 200px;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    background-color: white;
+    margin-left: 0 auto;
+    flex-direction: column;
+    margin-left: 40px;
+}
+.card{
+    margin-top: 20px;
+    background-color: white;
+}
+.card2{
+    margin-top: 18px;
+    background-color: white;
+}
+.inson p{
+    width: 400px;
+}
+.inson1{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.rew{
+    background-color: rgba(243, 251, 248, 1);
+    width: 300px;
+}
+.kuryer{
+    display: flex;
+    justify-content: space-around;
+}
+.kuryer{
+    position: absolute;  
+    margin-left: 750px; 
+    background-color: rgba(9, 166, 109, 1); 
+    border-radius: 50%;
+}
+.chala{
+    position: absolute;
+    margin-left: 800px;
+}
+.qism4{
+    margin-top: 50px;
+    height: 600px;
+    width: 100%;
+    background-color: rgba(9, 166, 109, 0.05);
+    display: flex;
+    justify-content: space-around;
+}
+.chaprosm{
+    padding-top: 60px;
+    margin-left: 45px;
+}
+.ungtomn{
+    margin-top: 50px;
+    width: 300px;
+}
+.ios{
+    background-color: rgba(9, 166, 109, 1);
+    border-radius: 50%;
+}
+.fl{
+    
+    padding-right: 45px;
+}
+.qism5{
+    margin-top: 80px;
+    width: 800px;
+    height: 400px;
+    display: flex;
+    justify-content: space-around;
+}
+.passa{
+    width: 200px;
+}
+.ung{
+    background-color: rgba(9, 166, 109, 1);
+    border-radius: 50%;
+}
+.rasmaka{
+    background-color: rgba(243, 251, 248, 1);
+    border-radius: 50%;
+}
+.qism6{
+    width: 600px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.ohiriung h5{
+    background-color: rgba(243, 251, 248, 1);
+    border-radius: 20px;
+    width: 100px;
+    height: 30px;
+}
+.ohiriung{
+    margin-left: 45px;
+}
+.ohiriung img{
+    margin-top: 150px;
+}
+.ohiriung p{
+    margin-top: 50px;
+}
+.qism7 {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.qism8 {
+    display: flex;
+    width: 80%;
+    background-color: white;
+    border: 1px solid white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.section {
+    flex: 1;
+    padding: 20px;
+    text-align: left;
+}
+
+.section h2 {
+    color: #333;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.section p, .section a {
+    color: #666;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.section a:hover {
+    color: #007BFF;
+}
+
+.contact-us a {
+    margin-right: 10px;
+    color: #666;
+    font-size: 1.2em;
+}
+
+.contact-us a:hover {
+    color: #007BFF;
+}
